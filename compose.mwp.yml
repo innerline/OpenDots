@@ -31,7 +31,7 @@ services:
       # Intelligence platform — globally unique thread ids make that a 409/404 and every turn
       # dies "Failed to initialize thread". The AG-UI door runs the same Bot (same tools, role,
       # signed-run treatment) and streams back what an HttpAgent consumes.
-      REMOTE_DOT_AGENTS: "Honey=http://100.81.213.106:3002/api/agui/agent/honey/run"
+      REMOTE_DOT_AGENTS: "Honey=http://100.81.213.106:8162/"
       # self-hosted Intelligence lives on the host k3d (loopback :51410/:51412);
       # .env's localhost values would point at the container itself (Pi, live-tested)
       # [PI-GWFIX-20261030] cpk runtime 1.75.0 hands the SERVER's own gateway URL to browsers
